@@ -6,7 +6,7 @@ Resultados de las pruebas:
     * Permite definir con claridad los stems en PageObject, así como las sentencias tipo gerkin, lo que permitiría que la definición de la estructura de la prueba podría realizarse entre un tester y el cliente (given-when-then) y luego con base en eso se pueden desarrollar los scripts de prueba.
     * Al implementar los steps con los when y then, facilita implementar aserciones en PageObject de manera más fácil, lo que desacopla mejor la interfaz de usuario del escenario de pruebas
 
-**  Contras:**
+  **Contras:**
     * La instalación no fue tan fácil ya que en la documentación se asume que se tiene instalado todo (ADB, chromium, etc).
     * El lenguaje no siempre es tan sencillo al principio, lo que implica una posible curva de aprendizaje mayor.
     * Al no tener una interfaz de usuario sino solo tener comandos y archivos, se dificulta el diseño y desarrollo de las pruebas y la velocidad de codificación de las pruebas fue menor que en cypress por éste motivo, además que en kraken algunos errores no son tan verbosos (ej. cuando en la definición del step se tienen más strings que parámetros del método, el error que sale dice el uso de asíncronos y promesas!!!)
@@ -20,6 +20,6 @@ Resultados de las pruebas:
     * La separación en archivos y permitir ejecutarlos de manera individual también facilita el desarrollo de las pruebas al no tener que probar toda la suite completa o mover archivos como en kraken.
     * El lenguaje nos pareció mucho más intuitivo y cercano al conocimiento actual, facilitando la curva de aprendizaje.
 
-**  Contras:**
+  **Contras:**
     * No se cuenta con un editor integrado con intellisense sobre los archivos de especificación ni ayuda contextual, eso ayudaría mucho a mejorar las pruebas.
     * No se si por inexériencia, pero me pareció que no era fácil ejecutar las validaciones de assert dentro de utils (que actua como PageObject" entonces el desacoplamiento de la interfaz la sentimos "a medias"
