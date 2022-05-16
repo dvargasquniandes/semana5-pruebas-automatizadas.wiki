@@ -38,6 +38,8 @@ Resultados de las pruebas:
 **Backstop JS**
 Pros:
 * Las pruebas de regresión visual son bastante rápidas y se basan en principios sencillos de analisis de imagenes con un buen nivel de exactitud, a partir de estas comparaciones se puede determinar si los cambios son significativos o represetan un impacto negativo sobre la calidad de la aplicacion.
+* Tiene integración con github.
 
 Contras:
 * Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta y los parámetros que se eligen para la función.
+* Curva de aprendizaje mas larga que resemble.
