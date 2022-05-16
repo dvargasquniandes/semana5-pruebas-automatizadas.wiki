@@ -23,3 +23,12 @@ Resultados de las pruebas:
   **Contras:**
     * No se cuenta con un editor integrado con intellisense sobre los archivos de especificación ni ayuda contextual, eso ayudaría mucho a mejorar las pruebas.
     * No se si por inexériencia, pero me pareció que no era fácil ejecutar las validaciones de assert dentro de utils (que actua como PageObject" entonces el desacoplamiento de la interfaz la sentimos "a medias"
+
+
+### Pros y contras de Resemble JS y Backstop JS
+**Resemble:**
+   **Pros:**
+    * Es fácil de usar la librería y la documentación que se proporciona en Github es sufuciente para llevar a cabo el análisis de imágenes
+
+   **Contras:**
+    * Personalmente creo que el resultado de las diferencias podría ser mejor ya que aunque se muestran en colores diferentes todo lo diferente, siento que no es tan claro
