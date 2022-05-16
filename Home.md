@@ -29,9 +29,11 @@ Resultados de las pruebas:
 **Resemble:**
    **Pros:**
     * Es fácil de usar la librería y la documentación que se proporciona en Github es sufuciente para llevar a cabo el análisis de imágenes
+    * Se puede integrar con facilidad con scripts de automatización sin esfuerzo mayor y como el resultado se obtiene en memoria, es fácil determinar que hacer con las imágenes de resultado
 
    **Contras:**
     * Personalmente creo que el resultado de las diferencias podría ser mejor ya que aunque se muestran en colores diferentes todo lo diferente, siento que no es tan claro
+    * No es fácil comparar una región con otra basado en un marcado, lo que hace que algunos movimientos de la pantalla o cambios pequeños aumenten elumbral de diferencia.
 
 **Backstop JS**
 Pros:
