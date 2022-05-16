@@ -34,8 +34,8 @@ Resultados de las pruebas:
     * Personalmente creo que el resultado de las diferencias podría ser mejor ya que aunque se muestran en colores diferentes todo lo diferente, siento que no es tan claro
 
 **Backstop JS**
-    **Pros:**
-    * Las pruebas de regresión visual son bastante rápidas y se basan en principios sencillos de analisis de imagenes con un buen nivel de exactitud, a partir de estas comparaciones se puede determinar si los cambios son significativos o represetan un impacto negativo sobre la calidad de la aplicacion.
+Pros:
+* Las pruebas de regresión visual son bastante rápidas y se basan en principios sencillos de analisis de imagenes con un buen nivel de exactitud, a partir de estas comparaciones se puede determinar si los cambios son significativos o represetan un impacto negativo sobre la calidad de la aplicacion.
 
-    **Contras:**
-    * Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta y los parámetros que se eligen para la función.
+Contras:
+* Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta y los parámetros que se eligen para la función.
